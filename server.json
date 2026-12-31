@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.causivo/brain",
+  "description": "Cross-agent persistent memory, keyed truth, task handoffs, and preflight safety guardrails MCP server for Claude Code, Codex CLI, Cursor, Windsurf, and Gemini CLI.",
+  "websiteUrl": "https://www.causivo.ai/brain/",
+  "repository": {
+    "url": "https://github.com/waynefu001/causivo-brain-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.causivo.ai/api/brain/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer cb_live_... API key (free at https://www.causivo.ai/brain/)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
